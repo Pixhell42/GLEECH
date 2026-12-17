@@ -39,7 +39,7 @@
     "electron": "46.0.0-alpha.12",
     "electron-builder": "26.15.3",
     "electron-vite": "5.0.0",
-    "vite": "7.3.7"
+    "vite": "7.3.8"
   },
   "license": "MIT"
 }
